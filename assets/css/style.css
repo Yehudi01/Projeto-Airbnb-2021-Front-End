@@ -1,0 +1,551 @@
+@font-face{
+    font-family: "airbnb--black";
+    src: url("../fonts/airbnb-cereal-font/AirbnbCereal_W_Bk.otf");
+}
+@font-face{
+    font-family: "airbnb--light";
+    src: url("../fonts/airbnb-cereal-font/AirbnbCereal_W_Lt.otf");
+}
+@font-face{
+    font-family: "airbnb--blk";
+    src: url("../fonts/airbnb-cereal-font/AirbnbCereal_W_Blk.otf");
+}
+@font-face{
+    font-family: "airbnb--md";
+    src: url("../fonts/airbnb-cereal-font/AirbnbCereal_W_Md.otf");
+}
+@font-face{
+    font-family: "airbnb--xbd";
+    src: url("../fonts/airbnb-cereal-font/AirbnbCereal_W_XBd.otf");
+}
+@font-face{
+    font-family: "airbnb--bd";
+    src: url("../fonts/airbnb-cereal-font/AirbnbCereal_W_Bd.otf");
+}
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+/* Aviso da COVID -MENU */
+
+.topo {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 57px;
+    background-color: #222222;
+}
+
+.aviso--covid {
+    color: #A3A3A3;
+    font-weight: 500;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 14px;
+    text-decoration: underline;
+    font-family: "airbnb--black";
+}
+.aviso--covid:hover {
+    color: #868989;
+    cursor: pointer;
+}
+
+/* Header -- Menu */
+.fundo--hero {
+    height: 843px;
+    background-image: url("../img/hero.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 80px;
+}
+
+.menu--flex{
+    flex: 1;
+}
+
+.logo {
+    height: 36px;
+    margin-left: 152px;
+    cursor: pointer;
+}
+
+.menus {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.item--menu {
+    flex: 1;
+    font-family: "airbnb--light";
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.last--menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.language--icon {
+    font-size: 20px;  
+    margin-left: 120px;  
+    background-color: transparent;
+    padding: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.language--icon:hover {
+    background-color: #F7F7F7;
+    padding: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.button--icon {
+    display: flex;
+    align-items: center;
+    background-color: #F7F7F7;
+    padding: 5px;
+    border-radius: 20px;
+    border: none;
+    margin-left: 6px;
+    cursor: pointer;
+}
+
+
+.menu--icon {
+    font-size: 20px;
+    color: #717171;
+    margin-left: 3px;
+}
+
+.account--icon {
+    font-size: 30px;
+    margin-left: 7px;
+    color: #717171;
+
+}
+
+/* Campo de busca */
+
+.campo {
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pesquisar--campo {
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    max-width: 46%;
+    background-color: white;
+    border-radius: 45px;
+    border: 1px solid rgba(0, 0, 0, 0.102);
+    cursor: pointer;
+}
+
+.opçoes--busca {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.div--busca--1 {
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+}
+
+.opçoes--busca--1 {
+    flex: 1.8;
+    display: flex;
+    font-family: "airbnb--md";
+    font-size: 13px;
+    flex-direction: column;
+}
+
+.opçoes--busca--4 {
+    flex: 1.5;
+    display: flex;
+    font-family: "airbnb--md";
+    font-size: 13px;
+    flex-direction: column;
+}
+
+.primeiro--item {
+    font-family: "airbnb--md";
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 3px;
+}
+
+.segundo--item {
+    font-size: 14px;
+    color: gray;
+    font-family: "airbnb--lt";
+    font-weight: 100;
+}
+
+.separator--1 {
+    position: absolute;
+    background-color: rgb(227, 227, 227);
+    height: 35px;
+    width: 1px;
+    margin-left: 250px;
+}
+.separator--2, .separator--3 {
+    position: absolute;
+    background-color: rgb(227, 227, 227);
+    height: 35px;
+    width: 1px;
+    margin-left: 140px;
+}
+
+.search--icon {
+    background-color:  #FF385C;
+    padding: 13px;
+    color: rgba(255, 255, 255, 0.929);
+    border-radius: 50%;
+    margin-right: 8px;
+    font-size: 22px;
+    cursor: pointer;
+}
+.search--icon:hover {
+    background-color: #e41d5d;
+}
+
+/* Hero--title */
+
+.title--hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 230px 150px;
+}
+
+.title--h1 {
+    font-family: "airbnb--bd";
+}
+
+.h1--1 {
+    font-size: 60px;
+}
+.h1--2 {
+    font-size: 60px;
+    margin-top: -25px;
+}
+
+.subtitle--h2 {
+    font-size: 19px;
+    margin-top: 5px;
+    font-family: "airbnb--light";
+    font-weight: 100;
+}
+
+.button--hero {
+    align-self: flex-start;  
+    border: none;
+    background-color: #000000;
+    color: white;
+    margin-top: 15px;
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-family: "airbnb--light";
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Section--2 */
+
+.explore, .lugar, .descubra {
+    margin: 80px 0 30px 80px;
+    font-size: 35px;
+    font-family: "airbnb--bd";
+
+}
+
+.section--2 {
+    height: 80px;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+.local--item {
+    flex: 1;
+    display: flex;
+    cursor: pointer;
+}
+
+.imagem--local {
+    flex: 1;
+    
+}
+
+.textos--local {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+}
+
+.image--1 {
+    border-radius: 10px;
+    width: 100%;
+    max-width: 100px;
+}
+
+.textos--local p{
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "airbnb--bd";
+    color: #222222;
+    margin: 12px 0px 5px 10px;
+    
+}
+
+.textos--local span{
+    font-family: "airbnb--light";
+    font-size: 15px;
+    font-weight:600;
+    color: #222222;
+    margin-left: 10px;
+}
+
+.div--lugar {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 22px;
+    padding: 10px 80px;
+}
+
+.lugares {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.lugares img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.div--lugar p{
+    font-size: 24px;
+    color:#222222;
+    font-family: "airbnb--bd";
+    margin-top: 7px;
+}
+
+.hospedar {
+    padding: 80px;
+}
+
+.imagem--hospedar {
+    height: 400px; 
+    background-image: url('../img/retrato.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right center;
+    background-color: #1c1713;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    border-radius: 12px;
+}
+
+.title--hospedar {
+    font-family: 'airbnb--bd';
+    padding: 80px;
+}
+
+.title--hospedar h1 {
+    color: #F7F7F7;
+    font-size: 60px;
+}
+
+.title--hospedar p {
+    color: #d4d4d4;
+    font-size: 19px;
+    font-family: 'airbnb--light';
+}
+
+.button--hospedar {
+    padding: 16px 28px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 30px;
+    font-family: 'airbnb--light';
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.descubra {
+    margin: 0px 80px;
+}
+
+.descubra p {
+    display: flex;
+    flex-direction: column;
+    font-size: 35px;
+    font-family: "airbnb--bd";
+}
+
+.descubra span {
+    display: flex;
+    flex-direction: column;
+    font-size: 35px;
+    font-family: "airbnb--light";
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.todo--atividade {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 10px 80px;
+    height: 450px;
+    cursor: pointer;
+}
+
+.atividade--item {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.atividade--item img {
+    width: 560px;
+    height: 560px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.atividade--item b {
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    font-family: "airbnb--black";
+    font-weight: 900;
+    color: #222222;
+    margin-top: 10px;
+
+}
+
+.atividade--item p {
+    display: flex;
+    flex-direction: column;
+    font-size: 17px;
+    font-weight: 600;
+    font-family: "airbnb--light";
+    color: grey;
+    margin-top: 5px;
+}
+
+/* Rodapé */
+
+.rodape {
+    background-color: #F7F7F7;
+    border: #000000;
+    padding: 45px 80px;
+    margin-top: 50px;
+    border-top: 1px solid rgb(202, 202, 202);
+}
+
+.menu--rodape {
+    display: flex;
+    flex-direction: row;
+}
+
+.sections--title {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    font-family: 'airbnb--black';
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.sections--title p {
+    margin: 25px 0 0 0;
+    font-family: 'airbnb--light';
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.rodape--end {
+    border-top: 1px solid rgb(202, 202, 202);
+    margin-top: 60px;
+    padding-top: 24px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    font-family: 'airbnb--light';
+    font-size: 15px;
+    color: #222222;
+}
+
+.rodape--item--2 {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.rodape--opcao {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.rodape--globo {
+    font-size: 20px;
+}
+
+.rodape--redes {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-left: 32px;
+}
+
+.rodape--redes svg {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+
