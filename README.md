@@ -1,6 +1,6 @@
 # Clone da página inicial do Airbnb
 
-Recriação visual da página inicial do Airbnb, em português, feita com **HTML e CSS** como projeto de estudo de front-end.
+Recriação visual da página inicial do Airbnb de 2021, em português, feita com **HTML e CSS** como projeto de estudo de front-end.
 
 ## 📄 Seções da página
 
